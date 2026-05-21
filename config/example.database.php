@@ -1,9 +1,9 @@
 <?php
 class Database {
-    private $host = 'localhost';
-    private $db_name = 'college_voting';
-    private $username = 'root';
-    private $password = '';
+    private $host = 'sqlXXX.infinityfree.com';
+    private $db_name = 'YOUR_DATABASE_NAME';
+    private $username = 'YOUR_DB_USERNAME';
+    private $password = 'YOUR_DB_PASSWORD';
     private $conn;
 
     public function connect() {

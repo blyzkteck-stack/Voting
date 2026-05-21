@@ -16,5 +16,11 @@ Desktop.ini
 .env
 .env.local
 
+# Uploaded images
+assets/uploads/*
+
+# Database config (contains credentials)
+config/database.php
+
 # Git
 .gitattributes
